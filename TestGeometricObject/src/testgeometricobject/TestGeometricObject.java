@@ -19,6 +19,17 @@ public class TestGeometricObject {
         String theColor = myCircle.getColor();
         double theRadius = myCircle.getRadius();
         double theArea = myCircle.getArea();
+        double theDiameter = myCircle.getDiameter();
+        
+        System.out.println("A myCircle " + theString);
+        System.out.println("The color is " + theColor);
+        System.out.println("The raidus is " + theRadius);
+        System.out.println("The area is " + theArea);
+        System.out.println("The diameter is " + theDiameter);
+        
+        System.out.println();
+        Rectangle myRectangle = new Rectangle(2,3);
+        System.out.println("rectangle area is: " + myRectangle.getArea());
+        System.out.println(myRectangle.toString());
     }
-    
 }

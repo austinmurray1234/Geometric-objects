@@ -14,6 +14,7 @@ public class Circle extends GeometricObject {
     private double radius;
 
     public Circle() {
+        radius = 1.0;
     }
 
     public Circle(double radius) {
@@ -24,10 +25,26 @@ public class Circle extends GeometricObject {
         super(color, filled);
         this.radius = radius;
     }
+    
+    public void setRadius(double radius) {
+        this.radius = radius;
+    }
+    
+    public double getDiameter() {
+        return this.radius * 2;
+    }
+    
+    public double getRadius() {
+        return radius;
+    }
+    
+    public double getArea() {
+        return Math.PI * radius * radius;
+    }
 
     @Override
     public String toString() {
-        return "Circle{" + "radius=" + radius + '}';
+        return (" a Circle radius = " + radius);
     }
 
 }
